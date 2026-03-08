@@ -148,6 +148,7 @@ For team contacts, area ownership, and subsystem maintainers, see the [maintaine
 | File | Why It Matters |
 |---|---|
 | `CONTRIBUTING.md` | Maintainer list, subsystem ownership, PR process |
+| [`AREAS.md`](AREAS.md) | Subsystem map — functional areas, ownership, unclaimed gaps |
 | `VISION.md` | Priorities and what NOT to merge |
 | `AGENTS.md` | AI agent behavior guidelines |
 | `SECURITY.md` | Vulnerability reporting |
@@ -190,7 +191,7 @@ openclaw doctor --fix  # Diagnose and fix issues
 
 ## Once You're Rolling
 
-- Pick a subsystem — review the ownership table in [CONTRIBUTING.md](https://github.com/openclaw/openclaw/blob/main/CONTRIBUTING.md#maintainers), announce your focus in `#maintainers`
+- Pick a subsystem — review the [subsystem map](AREAS.md) to find unclaimed areas, announce your focus in `#maintainers`
 - Watch a release — observe the beta → stable flow in `#maintainers`
 - Make an original contribution — pick a bug from post-release issues, submit a proper PR
 
